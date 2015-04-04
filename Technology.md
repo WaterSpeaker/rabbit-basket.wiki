@@ -27,5 +27,12 @@ Example:
     2015-04-01 12:34:14, org.wikimedia.wikipedia, 720, 2015-04-01 12:46:14
     2015-04-01 12:46:14, org.telegram.messenger, 720, 2015-04-01 12:58:14
 
+Android's file storage methods:
+
 * http://developer.android.com/intl/zh-cn/training/basics/data-storage/files.html
 * http://developer.android.com/training/basics/data-storage/index.html
+
+Java file IO:
+
+* http://www.tutorialspoint.com/java/java_files_io.htm
+* http://docs.oracle.com/javase/7/docs/api/java/io/File.html
