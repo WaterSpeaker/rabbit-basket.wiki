@@ -1,3 +1,11 @@
+## Android running application
+
+Android 5.0 (API 21) removed getRectentTask() and some other API, so we cannot use these API to get recent opend application.
+
+However, `ActivityManager.getRunningAppProcesses()` can get the top running process and the package name. So we can know which application is opened. This API works with Android from API 3 to API 22 (latest).
+
+* http://developer.android.com/intl/zh-cn/reference/android/app/ActivityManager.html#getRunningAppProcesses%28%29
+
 ## Service
 
 We need to create 2 service, both of them are always running:
@@ -36,3 +44,17 @@ Java file IO:
 
 * http://www.tutorialspoint.com/java/java_files_io.htm
 * http://docs.oracle.com/javase/7/docs/api/java/io/File.html
+
+## Predict algorithm
+
+Short period and long period predict should have two predict model.
+
+**Short period prediction**: decided by most recent opened applications. In a period of 30 minutes, users may switch between some specified application. We can statistics the top 90% applications, and then use KNN, or other methods, calculate the likelihood of next application.
+
+**Long period prediction**: decided by scene. Time is a major factor. In the morning, noon, evening, users application choices are different. At the same time of different days, user may doing different things, such as taking on bus, working, stay home... the status of user will affect application usage results.
+
+## Float icon
+
+There is a library used to create float icon like Facebook chat:
+
+* https://github.com/premnirmal/Magnet
