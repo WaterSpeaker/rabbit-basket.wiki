@@ -53,6 +53,11 @@ Short period and long period predict should have two predict model.
 
 **Long period prediction**: decided by scene. Time is a major factor. In the morning, noon, evening, users application choices are different. At the same time of different days, user may doing different things, such as taking on bus, working, stay home... the status of user will affect application usage results.
 
+APPM algorithm
+
+* http://people.cs.umass.edu/~aparate/softwares.html
+* http://people.cs.umass.edu/~aparate/appm.html
+
 ## Float icon
 
 There is a library used to create float icon like Facebook chat:
