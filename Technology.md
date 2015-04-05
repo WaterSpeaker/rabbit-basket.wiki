@@ -62,14 +62,14 @@ Short period and long period predict should have two predict model.
 
 To make the original code run on my computer (GNU/Linux, openSUSE 13.2 x64), I did following things:
 
-**Step 0: install software package.**
+**Step 1: install software package.**
 
 * g++, prelink (for compiling C++ code)
 * java-1_7_0-openjdk i386, java-1_7_0-openjdk-devel i386, java-1_7_0-openjdk-headless i386
 
 You must install 32 bit jre to run a Java program in 32 bit mode. In openSUSE I can only choose 32 bit or 64 bit jre in offical package repo. But if you download jre RPMs from https://java.com/ , you can own both 32 bit and 64 bit jre at the same time.
 
-**Step 1: modify compile script `appm-jni/compile.sh`**
+**Step 2: modify compile script appm-jni/compile.sh**
 
     g++ -fpic -c -I"/usr/lib/jvm/java-1.7.0-openjdk-1.7.0/include" -I"/usr/lib/jvm/java-1.7.0-openjdk-1.7.0/include/linux" -m32 Model.cpp
     g++ -fpic -c -I"/usr/lib/jvm/java-1.7.0-openjdk-1.7.0/include" -I"/usr/lib/jvm/java-1.7.0-openjdk-1.7.0/include/linux" -m32 PPMd.cpp
@@ -81,21 +81,21 @@ You must install 32 bit jre to run a Java program in 32 bit mode. In openSUSE I 
 
 This script is ONLY for GNU/Linux.
 
-** Step 3: run the compile script.**
+**Step 3: run the compile script.**
 
-** Step 4: modify java code `PPM.java`
+**Step 4: modify java code PPM.java**
 
 	static {
 		System.load(System.getProperty("user.dir")+"/libs/libappm.so");
 	}
 
-** Step 5: modify Eclipse project property.**
+**Step 5: modify Eclipse project property.**
 
 Build: openjdk-1.7 32-bit
 
 Run: openjdk-1.7 32-bit
 
-** Step 6: run.**
+**Step 6: run.**
 
 ### Android Native Development Kits
 
