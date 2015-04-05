@@ -53,10 +53,16 @@ Short period and long period predict should have two predict model.
 
 **Long period prediction**: decided by scene. Time is a major factor. In the morning, noon, evening, users application choices are different. At the same time of different days, user may doing different things, such as taking on bus, working, stay home... the status of user will affect application usage results.
 
-APPM algorithm
+### APPM algorithm
 
 * http://people.cs.umass.edu/~aparate/softwares.html
 * http://people.cs.umass.edu/~aparate/appm.html
+
+### Android Native Development Kits
+
+Since APPM uses the C++ implementation of PPMd (PPMII), we need Android NDK to include it in Android application, which is written in Java.
+
+Android NDK can compile one C++ libary into three major platforms: ARM, x86, MIPS. These .so files will be placed in different paths. When application is running, system will call the right libary for current CPU architecture of device. See https://software.intel.com/en-us/blogs/2014/07/03/how-to-set-up-an-ndk-project-to-compile-for-multiple-target-platforms
 
 ## Float icon
 
