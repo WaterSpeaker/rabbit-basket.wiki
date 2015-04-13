@@ -101,7 +101,11 @@ Run: openjdk-1.7 32-bit
 
 Since APPM uses the C++ implementation of PPMd (PPMII), we need Android NDK to include it in Android application, which is written in Java.
 
-Android NDK can compile one C++ libary into three major platforms: ARM, x86, MIPS. These .so files will be placed in different paths. When application is running, system will call the right libary for current CPU architecture of device. See https://software.intel.com/en-us/blogs/2014/07/03/how-to-set-up-an-ndk-project-to-compile-for-multiple-target-platforms
+Android NDK can compile one C++ libary into three major platforms: ARM, x86, MIPS. These .so files will be placed in different paths. When application is running, system will call the right libary for current CPU architecture of device. See
+
+* https://developer.android.com/tools/sdk/ndk/index.html
+* https://software.intel.com/en-us/blogs/2014/07/03/how-to-set-up-an-ndk-project-to-compile-for-multiple-target-platforms
+* https://www.gnu.org/software/make/manual/make.html
 
 ## Float icon
 
