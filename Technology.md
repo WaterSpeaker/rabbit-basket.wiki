@@ -97,6 +97,10 @@ Run: openjdk-1.7 32-bit
 
 **Step 6: run.**
 
+### Test data set
+
+* appusage.sql http://livelab.recg.rice.edu/traces.html
+
 ### Android Native Development Kits
 
 Since APPM uses the C++ implementation of PPMd (PPMII), we need Android NDK to include it in Android application, which is written in Java.
@@ -107,7 +111,7 @@ Android NDK can compile one C++ libary into three major platforms: ARM, x86, MIP
 * https://software.intel.com/en-us/blogs/2014/07/03/how-to-set-up-an-ndk-project-to-compile-for-multiple-target-platforms
 * https://www.gnu.org/software/make/manual/make.html
 
-## Float icon
+### Float icon
 
 There is a library used to create float icon like Facebook chat:
 
