@@ -13,6 +13,7 @@ We need to create 2 service, both of them are always running:
 2. AppPredictService: predict next applications, based on trainning data read from log file. It contains 2 model, one for short period predict, the other for long period predict.
 
 Create a service/process:
+* http://developer.android.com/guide/components/services.html
 * http://developer.android.com/intl/zh-cn/reference/android/app/Service.html
 
 Prevent service being killed by system
